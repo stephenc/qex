@@ -46,7 +46,7 @@ jobs:
         #
         # Two versions of Ubuntu, because a fault that appears on one of them
         # and not on the other says immediately where to look.
-        os: [ubuntu-22.04, ubuntu-24.04, macos-14]
+        os: [ubuntu-22.04, ubuntu-24.04, macos-15]
     steps:
       - uses: actions/checkout@v5
       - name: Install Rust
@@ -135,9 +135,9 @@ jobs:
           - target: aarch64-unknown-linux-musl
             os: ubuntu-24.04
           - target: x86_64-apple-darwin
-            os: macos-14
+            os: macos-15
           - target: aarch64-apple-darwin
-            os: macos-14
+            os: macos-15
     steps:
       - uses: actions/checkout@v5
       - name: Install Rust for ${{ matrix.target }}
