@@ -236,7 +236,7 @@ jobs:
     strategy:
       fail-fast: true
       matrix:
-        os: [ubuntu-24.04, macos-14]
+        os: [ubuntu-24.04, macos-15]
     steps:
       - uses: actions/checkout@v5
         with:
@@ -266,10 +266,10 @@ jobs:
             os: ubuntu-24.04
           - name: Darwin-x86_64
             target: x86_64-apple-darwin
-            os: macos-14
+            os: macos-15
           - name: Darwin-arm64
             target: aarch64-apple-darwin
-            os: macos-14
+            os: macos-15
     steps:
       - uses: actions/checkout@v5
         with:
