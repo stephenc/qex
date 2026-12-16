@@ -201,15 +201,18 @@ a SIGTERM stops the command that waits for it.
 
 ## Install
 
-With [mise](https://mise.jdx.dev/), which needs no build:
+With the [mise GitHub backend](https://mise.jdx.dev/dev-tools/backends/github.html),
+which installs a release binary without a build:
 
 ```sh
-mise x ubi:stephenc/qex -- qex --version   # run it, and change no configuration
-mise use -g ubi:stephenc/qex               # for this account, and every project in it
+mise x github:stephenc/qex -- qex --version      # run it, and change no configuration
+mise use -g github:stephenc/qex               # for this account, and every project in it
 ```
 
 `mise use` alone does not put qex on your path: mise must be active in the
 shell, or its shims must be on the path. `mise doctor` says whether it is.
+For an existing configuration that uses the old backend, see the
+[migration steps](https://github.com/stephenc/qex#install).
 
 Or with cargo:
 
